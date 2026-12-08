@@ -77,9 +77,8 @@
   "drag_and_drop_selection": {
     "enabled": false,
   },
-  "markdown_preview": {
-    "open_markdown_files_in_preview": true,
-  },
+  // Editor
+  "tab_size": 2,
 
   // Vim
   "vim_mode": false,
@@ -116,7 +115,7 @@
   "seed_search_query_from_cursor": "selection",
 
   // Files
-  "file_scan_exclusions": ["**/.venv", "**/.cache"],
+  "file_scan_exclusions": ["**/.venv", "**/.cache", "**/.ruff_cache"],
 
   // Languages
   "languages": {
@@ -133,6 +132,12 @@
       "format_on_save": "off",
     },
     "JSON": {
+      "format_on_save": "off",
+    },
+    "JSONC": {
+      "format_on_save": "off",
+    },
+    "JavaScript": {
       "format_on_save": "off",
     },
   },
